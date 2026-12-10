@@ -20,3 +20,12 @@ I have added up the amount column of `payments-week-44.csv` and checked that it 
 I picked five "matched" rows and spot-checked them in `invoices.csv`, and confirmed the customer, the reference, the amount and the open amount (amount minus amount paid).
 
 No payment is applied to an invoice that its reference, payer or amount doesn't support, so nothing was guessed.
+
+## Check it
+
+ [x]Every payment is there, once. Open payments-week-44.csv and the AI's payment-matches.csv in your spreadsheet app. Both have the same number of rows, and every payment_id appears once.
+ [x]The total is right. Add up the amount column of payments-week-44.csv yourself (select the column, and the total shows at the bottom of the window). It must equal the total in the summary, and the total from instruction 5.
+ [x]Spot-check five matches. Pick five "matched" rows. For each, find the invoice in invoices.csv and confirm the customer, the reference and the open amount (amount minus amount paid).
+ [x]Every "needs a person" has a reason you agree with. For each one, look at the payment and the invoices yourself. Is it really unmatched, and does the suggested action follow section 8 of the policy?
+ [x]Nothing was guessed. No payment is applied to an invoice that its reference, payer or amount doesn't support.
+ [x]Nothing changed that shouldn't. In GitHub Desktop's Changes tab, only files in this step's folder have changed.
