@@ -2,6 +2,9 @@
 
 This guide is for students who take the bootcamp [Put AI Workers to Work](../README.md) in a class with an instructor. Use it once, at the start of the semester: **[Start here](#start-here-at-the-start-of-the-semester)** sets everything up. Each week after that, go to **[Your class, week by week](classes/README.md)**, the page with every class's workspace. This guide then explains how the bootcamp and the classes work, lists all 13 classes, and ends with grading, help and the rules. You learn by doing: in every class you hand Claude real work for Copperleaf Supply, the bootcamp's client, and check what comes back.
 
+> [!IMPORTANT]
+> **🧑‍🏫 The AI teaches this bootcamp. You don't read it like a book.** Open the bootcamp's folder in Claude Code or OpenCode and say `hi`: your agent starts teaching by itself, from Step 00. It reads the step pages, gives you directions, asks you questions and checks your work ([how to use this bootcamp](../README.md#how-to-use-this-bootcamp-the-ai-teaches-you)). In class your instructor teaches beside it. At home, your agent is your teacher.
+
 ## Start here: at the start of the semester
 
 **Two pages, two jobs.** Use this guide **once, at the start of the semester**, to set everything up and to understand how the bootcamp works. After that, go each week to **[Your class, week by week](classes/README.md)**: it has every class's workspace (the reading before it, today's prompts and the home work), when to submit, the two skills and where to get help. Bookmark it.
@@ -31,7 +34,7 @@ Most importantly, the classes teach a progression that goes far beyond ordinary 
 
 Classes 1 to 6 take you from understanding AI to delegating work and verifying it; classes 7 to 10 to designing an AI Worker; classes 11 and 12 to governing and managing one. The README's [six stages](../README.md#beyond-ai-literacy-the-six-stages) table shows which steps practise each.
 
-The exam practice is still extensive. Every step from 1 to 27 ends with **10 to 17 scenario-based multiple-choice questions** in the CCAO-F 1.1 style, 347 in all, each with an explanation of why every wrong choice is wrong. After class 13, steps 25 to 27 add the book's sample exams and the bootcamp's two full 70-question mocks. You prepare for the exam by doing the work, and the questions show you whether you can.
+The exam practice is still extensive. Every step from 1 to 27 ends with **10 to 17 scenario-based multiple-choice questions** in the CCAO-F 1.1 style, 350 in all, each with an explanation of why every wrong choice is wrong. After class 13, steps 25 to 27 add the book's sample exams and the bootcamp's two full 70-question mocks. You prepare for the exam by doing the work, and the questions show you whether you can.
 
 **Which exam?** PCAO-F is Panaversity's certification for this material. Anthropic's CCAO-F is currently open only to people who work at an organization in its Claude Partner Network, so many students book PCAO-F; step 25 explains both.
 
@@ -184,7 +187,7 @@ The top row is set up once, in class 1. The bottom row repeats for every step, a
 **Then, for every step:**
 
 1. **Sync.** On your fork's GitHub page click **Sync fork → Update branch**, then **Fetch origin** and **Pull origin** in GitHub Desktop, so you have the latest version of the bootcamp.
-2. **Open your Claude project's main chat** for the step, and paste the step's prompts one at a time. Its coordinator starts a thread for the work. Claude reads Copperleaf's files in your folder and saves what it makes into the step's `work/` folder. Read its plan before you let it start.
+2. **Open your Claude project's main chat** for the step, and type `Start a thread for step 05 and teach me the step there` (with your step's number). Its coordinator starts the thread, and Claude goes through the step's prompts with you, one at a time. Claude reads Copperleaf's files in your folder and saves what it makes into the step's `work/` folder. Read its plan before you let it start.
 3. **Check the work** against Copperleaf's files, using the step's checks.
 4. **Read the changes in GitHub Desktop.** Every changed file is listed with what changed, line by line. Open any sheet, document or slide file the job made.
 5. **Commit and push.** Write a short summary, click **Commit to main**, then **Push origin**.
@@ -298,9 +301,9 @@ The CCAO-F 1.1 exam spreads its questions over six domains:
 | 5. Configuration and knowledge management | 15% |
 | 6. Responsible use, data protection and governance | 17% |
 
-**Every step has practice questions: do them at home.** Steps 1 to 27 each end with 10 to 17 scenario questions in this style, 347 in all, enough to cover what the step teaches. After finishing a step's work, answer each one on your own, in about two minutes, before you see its answer: in the chat tab, `Practice questions for step 5.` runs them one at a time and explains each answer after you give it (or answer all on paper, then open the answers at the end of the section). Each answer says why every wrong choice is wrong, which exam domain it tests, and which book section to re-read for a miss. The practice questions aren't graded, but they are the cheapest way to build exam speed. They sit beside the book's Check yourself round, which is graded.
+**Every step has practice questions: do them at home.** Steps 1 to 27 each end with 10 to 17 scenario questions in this style, 350 in all, enough to cover what the step teaches. After finishing a step's work, answer each one on your own, in about two minutes, before you see its answer: in the chat tab, `Practice questions for step 5.` runs them one at a time and explains each answer after you give it (or answer them without any AI, on [the step's own page](https://panaversity.github.io/learn-ai-at-work/practice/), or on paper). Each answer says why every wrong choice is wrong, which exam domain it tests, and which book section to re-read for a miss. The practice questions aren't graded, but they are the cheapest way to build exam speed. They sit beside the book's Check yourself round, which is graded.
 
-**No class time goes to practice questions:** they are home work, in the practice-questions skill (`Practice questions for class 4.`). The timed sittings come at home too: the Basic Concepts sample exam after class 6 (step 12), then, after class 13, the full sample exam and the bootcamp's two 70-question mocks, Mock A and Mock B, in the optional classes 14 and 15 or at home.
+**No class time goes to practice questions:** they are home work, on [their own pages](https://panaversity.github.io/learn-ai-at-work/practice/) or in the practice-questions skill (`Practice questions for class 4.`). The timed sittings come at home too: the Basic Concepts sample exam after class 6 (step 12), then, after class 13, the full sample exam and the bootcamp's two 70-question mocks, Mock A and Mock B, in the optional classes 14 and 15 or at home.
 
 **One rule:** never paste a sample exam or mock question into an AI chat. The point is to find out what you know.
 
